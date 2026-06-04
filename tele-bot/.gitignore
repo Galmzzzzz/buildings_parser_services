@@ -1,0 +1,43 @@
+# ---------------- Python ----------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# ---------------- Virtualenv ----------------
+venv/
+env/
+.venv/
+ENV/
+
+# ---------------- IDE / Editors ----------------
+# VSCode
+.vscode/
+# PyCharm
+.idea/
+
+# ---------------- OS ----------------
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.log
+
+# macOS
+.DS_Store
+
+# ---------------- Environment ----------------
+.env
+
+# ---------------- Data ----------------
+# Файлы данных и базы
+*.sqlite3
+*.db
+data.json
+
+# ---------------- Others ----------------
+*.egg-info/
+*.egg
+dist/
+build/

@@ -1,0 +1,976 @@
+{
+    "status": "OK",
+    "code": 200,
+    "data": {
+        "buildings": [
+            {
+                "buildingId": 2969,
+                "url": "/жк-imran-нур-султан-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/26577.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/26577.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Imran",
+                "address": "ул. Жумекен Нажимеденов, 29",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Алматинский",
+                "minPriceSqm": null,
+                "minPrice": null,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 1071,
+                        "name": "Nomad Group",
+                        "link": "/nomad-group",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [
+                    {
+                        "name": "hotDeal",
+                        "text": "Акция"
+                    }
+                ],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.11090076,
+                    "lng": 71.52150558
+                },
+                "constructionStatus": "construction",
+                "phone": "+7 (700) 836-84-67",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 4102,
+                "url": "/salman-city-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/44644.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/44644.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Salman City",
+                "address": "ул. ​Казыбек би, 41",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Нура",
+                "minPriceSqm": 418000,
+                "minPrice": 15925800,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 833,
+                        "name": "Ulytau Group",
+                        "link": "/mwc",
+                        "isBranded": false,
+                        "hexColor": "#B29784",
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.09680671,
+                    "lng": 71.38242857
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 (700) 836-84-87",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3742,
+                "url": "/жк-altyn-saulet-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/37028.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/37028.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Altyn Säulet",
+                "address": "ул. Кайым Мухамедханов, 30",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Нура",
+                "minPriceSqm": 446850,
+                "minPrice": 16015104,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 833,
+                        "name": "Ulytau Group",
+                        "link": "/mwc",
+                        "isBranded": false,
+                        "hexColor": "#B29784",
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "documents"
+                    },
+                    {
+                        "name": "aero"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.14155183,
+                    "lng": 71.35959102
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 (700) 836-84-87",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3923,
+                "url": "/жк-rauda-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/40571.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/40571.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Rauda",
+                "address": "просп. Туран, 71​",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Нура",
+                "minPriceSqm": 520000,
+                "minPrice": 20779200,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 1461,
+                        "name": "Isma Invest",
+                        "link": "/dfk-group",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "documents"
+                    },
+                    {
+                        "name": "chess"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.09537744,
+                    "lng": 71.39164482
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 (771) 480-20-20",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 2942,
+                "url": "/жк-tasty-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/41362.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/41362.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Tasty",
+                "address": "ул. Мухамеджан Тынышбайулы, стр. 6",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Алматинский",
+                "minPriceSqm": null,
+                "minPrice": null,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 948,
+                        "name": "Beles",
+                        "link": "/beles-holding",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.11524585,
+                    "lng": 71.53549995
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 (700) 836-87-55",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3246,
+                "url": "/жк-фирдаус-нур-султан-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/31964.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/31964.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Фирдаус",
+                "address": "ул. Ахмет Байтурсынулы, 18",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Алматинский",
+                "minPriceSqm": 370000,
+                "minPrice": 16280000,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 948,
+                        "name": "Beles",
+                        "link": "/beles-holding",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "chess"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.11699116,
+                    "lng": 71.51217184
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 (700) 836-84-68",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3343,
+                "url": "/жк-гимала1-астана-нур-султан",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/36236.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/36236.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Гималай",
+                "address": "ул. Жумекен Нажимеденов, 13/2",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Алматинский",
+                "minPriceSqm": 330000,
+                "minPrice": 12622500,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 948,
+                        "name": "Beles",
+                        "link": "/beles-holding",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.11418329,
+                    "lng": 71.51110533
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 (700) 836-84-71",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 321,
+                "url": "/жк-лесная-поляна-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/29994.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/29994.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "Жилой массив Лесная Поляна",
+                "address": "ул. Лесная Поляна, 1-37",
+                "mainGeoObject": {
+                    "id": 45,
+                    "name": "Косшы"
+                },
+                "subLocalityNominative": null,
+                "minPriceSqm": 292800,
+                "minPrice": 10679000,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 104,
+                        "name": "Global Expert Development Group",
+                        "link": "/global-expert-development-group",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "aero"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.00389598,
+                    "lng": 71.37502814
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 (700) 836-87-66",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 2706,
+                "url": "/жк-aviator-2-нур-султан-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/31392.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/31392.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Aviator 2",
+                "address": "ул. Арнасай",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Есильский",
+                "minPriceSqm": 320000,
+                "minPrice": 11337600,
+                "minPriceSqmByLayouts": null,
+                "status": "premium",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 504,
+                        "name": "Aiz Qurylys",
+                        "link": "/aiz-qurylys",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.04221435,
+                    "lng": 71.42685458
+                },
+                "constructionStatus": "ready",
+                "phone": "+7 747 094 0875",
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 4075,
+                "url": "/жк-salt-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/43321.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/43321.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Salt",
+                "address": "ул. Е-779, уч.32",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": null,
+                "minPriceSqm": 450000,
+                "minPrice": 21350000,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 1515,
+                        "name": "Aiva Group",
+                        "link": "/aiva-group",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "documents"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.08101886,
+                    "lng": 71.49418509
+                },
+                "constructionStatus": "construction",
+                "phone": null,
+                "isDeveloperPhoneShown": false
+            },
+            {
+                "buildingId": 3715,
+                "url": "/greenline-headliner-exclusive-astana",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/41204.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/41204.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "GreenLine. Headliner Exclusive",
+                "address": "ул. Толе би, 52, 54, 54/1",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Нура",
+                "minPriceSqm": null,
+                "minPrice": null,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 14,
+                        "name": "BI Group",
+                        "link": "/bi-group",
+                        "isBranded": false,
+                        "hexColor": "#15599D",
+                        "logoWhiteNoTextSvg": "//storage.googleapis.com/bd-kz-01/developer_image/logo_white_no_text_svg/614.svg?cache=20251015"
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "chess"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.1344055,
+                    "lng": 71.39930882
+                },
+                "constructionStatus": "construction",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 1676,
+                "url": "/жк-capital-park-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/32702.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/32702.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "Capital Park. Flowers",
+                "address": "просп. Аль-Фараби, стр. 11/3",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Есильский",
+                "minPriceSqm": 448000,
+                "minPrice": 22065370,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 14,
+                        "name": "BI Group",
+                        "link": "/bi-group",
+                        "isBranded": false,
+                        "hexColor": "#15599D",
+                        "logoWhiteNoTextSvg": "//storage.googleapis.com/bd-kz-01/developer_image/logo_white_no_text_svg/614.svg?cache=20251015"
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "aero"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.09825715,
+                    "lng": 71.44952514
+                },
+                "constructionStatus": "ready",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 4008,
+                "url": "/nexpo-classic-style-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/42004.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/42004.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "Nexpo Classic Style",
+                "address": "ул Турар Рыскулов, 1/1",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Есильский",
+                "minPriceSqm": 835000,
+                "minPrice": 31762500,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 14,
+                        "name": "BI Group",
+                        "link": "/bi-group",
+                        "isBranded": false,
+                        "hexColor": "#15599D",
+                        "logoWhiteNoTextSvg": "//storage.googleapis.com/bd-kz-01/developer_image/logo_white_no_text_svg/614.svg?cache=20251015"
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.08683231,
+                    "lng": 71.40619444
+                },
+                "constructionStatus": "construction",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3900,
+                "url": "/nexpo-trend-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/40179.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/40179.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "Nexpo Trend",
+                "address": "просп. Кабанбай батыра, участок №62А",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Есильский",
+                "minPriceSqm": 809000,
+                "minPrice": 39570000,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 14,
+                        "name": "BI Group",
+                        "link": "/bi-group",
+                        "isBranded": false,
+                        "hexColor": "#15599D",
+                        "logoWhiteNoTextSvg": "//storage.googleapis.com/bd-kz-01/developer_image/logo_white_no_text_svg/614.svg?cache=20251015"
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "chess"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.08511014,
+                    "lng": 71.41895728
+                },
+                "constructionStatus": "ready",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 4048,
+                "url": "/greenline-astra-astana",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/42767.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/42767.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "GreenLine. Astra",
+                "address": "ул. Е 796, 1 стр",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Нура",
+                "minPriceSqm": null,
+                "minPrice": null,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 14,
+                        "name": "BI Group",
+                        "link": "/bi-group",
+                        "isBranded": false,
+                        "hexColor": "#15599D",
+                        "logoWhiteNoTextSvg": "//storage.googleapis.com/bd-kz-01/developer_image/logo_white_no_text_svg/614.svg?cache=20251015"
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.1369192,
+                    "lng": 71.39551852
+                },
+                "constructionStatus": "ready",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3825,
+                "url": "/mod-comfort-astana",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/41003.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/41003.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "MOD Comfort",
+                "address": "ул. Турар Рыскулов, 16, 16/2",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Есильский",
+                "minPriceSqm": 535000,
+                "minPrice": 23303600,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 14,
+                        "name": "BI Group",
+                        "link": "/bi-group",
+                        "isBranded": false,
+                        "hexColor": "#15599D",
+                        "logoWhiteNoTextSvg": "//storage.googleapis.com/bd-kz-01/developer_image/logo_white_no_text_svg/614.svg?cache=20251015"
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [
+                    {
+                        "name": "chess"
+                    }
+                ],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.08090969,
+                    "lng": 71.43041361
+                },
+                "constructionStatus": "ready",
+                "phone": null,
+                "isDeveloperPhoneShown": false
+            },
+            {
+                "buildingId": 3951,
+                "url": "/жк-tumar-residence-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/41048.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/41048.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Tumar Residence",
+                "address": "просп. Мангилик Ел, 63/1",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Есильский",
+                "minPriceSqm": null,
+                "minPrice": null,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 446,
+                        "name": "Tumar Group",
+                        "link": "/tumar-group",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.0814425,
+                    "lng": 71.42025337
+                },
+                "constructionStatus": "ready",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3910,
+                "url": "/жк-sultan-beibarys-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/40353.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/40353.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Sultan Beibarys",
+                "address": "ул. Сыганак / ул. Анет Баба",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Нура",
+                "minPriceSqm": null,
+                "minPrice": null,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 446,
+                        "name": "Tumar Group",
+                        "link": "/tumar-group",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.12865687,
+                    "lng": 71.38313744
+                },
+                "constructionStatus": "construction",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3630,
+                "url": "/жк-м-зтау-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/40243.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/40243.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Muz Tau",
+                "address": "ул. Ахмет Байтурсынулы, 16/3",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Алматинский",
+                "minPriceSqm": 450000,
+                "minPrice": 18274500,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 948,
+                        "name": "Beles",
+                        "link": "/beles-holding",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.11635646,
+                    "lng": 71.50959959
+                },
+                "constructionStatus": "ready",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            },
+            {
+                "buildingId": 3810,
+                "url": "/жк-tumar-club-астана",
+                "images": [
+                    {
+                        "mediaSrc": {
+                            "default": {
+                                "x1": "https://storage.googleapis.com/bd-kz-01/buildings-v2/420x315/38699.jpg",
+                                "x2": "https://storage.googleapis.com/bd-kz-01/buildings-v2/840x630/38699.jpg"
+                            }
+                        }
+                    }
+                ],
+                "name": "ЖК Tumar Club",
+                "address": "​ул. Анет баба, 4",
+                "mainGeoObject": {
+                    "id": 1,
+                    "name": "Астана"
+                },
+                "subLocalityNominative": "Нура",
+                "minPriceSqm": 505000,
+                "minPrice": 36839750,
+                "minPriceSqmByLayouts": null,
+                "status": "basic",
+                "salesStatus": "available",
+                "developers": [
+                    {
+                        "developerId": 446,
+                        "name": "Tumar Group",
+                        "link": "/tumar-group",
+                        "isBranded": false,
+                        "hexColor": null,
+                        "logoWhiteNoTextSvg": null
+                    }
+                ],
+                "labels": [],
+                "featureLabels": [],
+                "hasTaxInclusion": false,
+                "location": {
+                    "lat": 51.1327941,
+                    "lng": 71.38482355
+                },
+                "constructionStatus": "construction",
+                "phone": null,
+                "isDeveloperPhoneShown": true
+            }
+        ]
+    },
+    "timestamp": 1768163783
+}
